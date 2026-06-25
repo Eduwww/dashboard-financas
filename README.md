@@ -2,17 +2,6 @@
 
 Um dashboard de finanças pessoais desenvolvido com **React**, **JavaScript** e **CSS**, permitindo visualizar entradas, saídas e categorias de gastos de forma clara e intuitiva.
 
-## 📸 Preview
-
-> Adicione aqui uma imagem do projeto.
-
-Exemplo:
-
-```
-assets/dashboard-preview.png
-```
-
----
 
 ## 🚀 Demonstração
 
